@@ -1,5 +1,5 @@
-@font-face{font-family:"Grenze Gotisch";src:url(fonts/GrenzeGotisch.ttf);font-weight:100 900;font-display:swap}
-@font-face{font-family:Rubik;src:url(fonts/Rubik.ttf);font-weight:300 900;font-display:swap}
+@font-face{font-family:"Grenze Gotisch";src:url(GrenzeGotisch.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:Rubik;src:url(Rubik.ttf);font-weight:300 900;font-display:swap}
 :root{color-scheme:dark;--deep:#0b2224;--teal:#123b3e;--panel:#1b4b4d;--bone:#f6eedb;--soft:#c3d6d0;--gold:#ffd04a;--coral:#ff6a4d}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--deep);color:var(--bone);font:17px/1.6 Rubik,system-ui,sans-serif;overflow-x:clip}
@@ -12,7 +12,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4
 .in{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
 
 /* the first screen: the picture runs to the right edge, the wall on its left is where the title goes */
-.hero{background:var(--teal) url(img/hero.jpg) 100% 100%/cover no-repeat;min-height:min(86vh,48.8vw);display:flex;align-items:center;position:relative}
+.hero{background:var(--teal) url(hero.jpg) 100% 100%/cover no-repeat;min-height:min(86vh,48.8vw);display:flex;align-items:center;position:relative}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b2224e6,#0b2224b0 34%,#0b222400 62%)}
 .hero .in{position:relative;width:100%;padding-block:48px}
 .hero h1{font-size:clamp(64px,10vw,148px);line-height:.86;text-shadow:0 .05em 0 #04100f}
